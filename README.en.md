@@ -81,6 +81,10 @@ Set it as an environment variable on Cloudflare and Vercel, or as a *Script prop
 - Only `GET` and `POST` are accepted, and redirects are not followed.
 - `UPSTREAM_HOST` (optional, default `api.telegram.org`) changes the target host.
 
+## Proxy for the Telegram app itself (not bots)
+
+Everything above is for **bots and servers**. To connect the Telegram *app*, you need an MTProto proxy on a VPS outside Iran, because Cloudflare, Vercel and Apps Script only accept HTTP. One-command setup and docs (in Persian) are in [`mtproto/`](./mtproto/README.md): `sudo ./install.sh` prints a ready `tg://proxy` link.
+
 ## Development
 
 ```bash

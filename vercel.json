@@ -1,0 +1,3 @@
+{
+  "rewrites": [{ "source": "/:path*", "destination": "/api/proxy?__tgproxy_path=:path*" }]
+}

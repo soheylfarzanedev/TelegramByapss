@@ -1,0 +1,12 @@
+# MTProto proxy for the Telegram app, powered by mtg (https://github.com/9seconds/mtg).
+# Run ./install.sh first: it writes config.toml and .env next to this file.
+services:
+  mtg:
+    image: nineseconds/mtg:2
+    container_name: telegram-mtproto
+    restart: unless-stopped
+    command: run /config.toml
+    ports:
+      - "${MTG_PORT:-443}:3128"
+    volumes:
+      - ./config.toml:/config.toml:ro

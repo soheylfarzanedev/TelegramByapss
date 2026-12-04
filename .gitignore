@@ -3,3 +3,7 @@ node_modules/
 .wrangler/
 .dev.vars
 .env
+
+# MTProto proxy secrets
+mtproto/config.toml
+mtproto/.env

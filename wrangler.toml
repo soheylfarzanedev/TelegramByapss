@@ -1,0 +1,8 @@
+name = "telegram-proxy"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+# Optional: uncomment to require a secret in the URL
+# (https://your-worker.workers.dev/<ACCESS_KEY>/bot<TOKEN>/getMe).
+# [vars]
+# ACCESS_KEY = "change-me"

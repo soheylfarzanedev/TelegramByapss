@@ -1,0 +1,14 @@
+{
+  "name": "telegram-bypass",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Telegram Bot API proxy for servers where api.telegram.org is blocked. Deploy on Cloudflare, Vercel or Google Apps Script.",
+  "type": "module",
+  "license": "Unlicense",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
